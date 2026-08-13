@@ -86,7 +86,7 @@ $$\Delta G = R \cdot T \cdot \ln(10^{-\hat{y}}) \quad (\text{kcal/mol})$$
 
 PharmGNN demonstrates that GNN graph architectures achieve state-of-the-art precision while providing actionable visual pharmacophore explainability. The interactive open-source workspace is available at:
 
-- **GitHub Repository:** `https://github.com/your-username/PharmGNN-Studio`
+- **GitHub Repository:** `https://github.com/lelumkshema/PharmGNN-Studio`
 - **Interactive Web App:** `http://localhost:5174`
 
 ---

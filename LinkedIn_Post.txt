@@ -15,7 +15,7 @@ To bridge computational graph deep learning and intuitive biological visualizati
 💻 **Tech Stack**: React 18, Vite 8, Tailwind CSS v4, KaTeX, Lucide Icons, Canvas API, and GNN Inference Engines.
 
 Check out the interactive demo & GitHub repository! 👇
-🔗 GitHub: https://github.com/your-username/PharmGNN-Studio
+🔗 GitHub: https://github.com/lelumkshema/PharmGNN-Studio
 🌐 Live Demo: http://localhost:5174
 
 What are your thoughts on graph deep learning for drug discovery and polypharmacology? Would love to hear your insights in the comments! 👇
