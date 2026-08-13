@@ -1,0 +1,23 @@
+🚀 Excited to announce PharmGNN Studio by Lelum Kshema: Harnessing Graph Neural Networks (GNNs) for Drug–Target Interaction (DTI) & Accelerated Drug Repurposing! 🧬💊
+
+Drug discovery is traditionally a 10-15 year, multi-billion-dollar endeavor. Drug repurposing—identifying novel therapeutic uses for existing FDA-approved drugs—offers a faster, safer, and cost-effective pathway to combat emerging diseases and off-target side effects.
+
+To bridge computational graph deep learning and intuitive biological visualization, I built **PharmGNN Studio** — an interactive research workspace powered by Graph Attention Networks (GAT), Graph Convolutions (GCN), MPNNs, and Heterogeneous Multiplex Graphs!
+
+✨ **Key Capabilities & Features:**
+1. 🧪 **Real-time Binding Affinity Prediction**: Calculates dissociation constants (pK_d, K_d in nM), binding free energy (ΔG in kcal/mol), and interaction probability scores across FDA candidates (Imatinib, Metformin, Remdesivir, Sildenafil) and target proteins (SARS-CoV-2 Mpro, EGFR Kinase, HER2, AChE).
+2. ⚛️ **GAT Attention Pharmacophore Heatmaps**: Renders 2D molecular graphs with dynamic self-attention overlays (α_ij), illuminating exactly which atomic groups (aromatic rings, hydrogen bond donors/acceptors) drive binding affinity.
+3. 🧬 **Protein Binding Pocket Networks**: Interactive contact maps highlighting catalytic dyads (His41 & Cys145 in Mpro 6LU7), distance Ångströms, and interaction mechanics.
+4. 🔄 **Step-by-Step Message Passing Explainer**: Interactive visual walkthrough of node feature matrix transformations, neighborhood aggregation, and readout pooling with live LaTeX equations.
+5. 🎯 **Virtual High-Throughput Screening**: Batch screens 50+ approved drugs against newly emerged target proteins with ranked leaderboards and clinical case studies.
+6. 📊 **Benchmark Dataset Analytics**: Evaluated on DAVIS (CI = 0.908) and KIBA benchmarks against state-of-the-art baselines.
+
+💻 **Tech Stack**: React 18, Vite 8, Tailwind CSS v4, KaTeX, Lucide Icons, Canvas API, and GNN Inference Engines.
+
+Check out the interactive demo & GitHub repository! 👇
+🔗 GitHub: https://github.com/your-username/PharmGNN-Studio
+🌐 Live Demo: http://localhost:5174
+
+What are your thoughts on graph deep learning for drug discovery and polypharmacology? Would love to hear your insights in the comments! 👇
+
+#GraphNeuralNetworks #DrugDiscovery #Bioinformatics #AIinHealthcare #DeepLearning #DrugRepurposing #ReactJS #MachineLearning #ComputationalBiology #GNN #PharmGNN
